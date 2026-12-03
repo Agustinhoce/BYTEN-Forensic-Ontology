@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this ontology or risk taxonomy in legal, forensic, or academic work, please cite it using these metadata."
+type: dataset
+title: "BYTEN Forensic Ontology: Knowledge Graph for Digital Evidence and Temporal Paradox Detection in Brazil"
+abstract: >-
+  Canonical SKOS/JSON-LD knowledge graph and risk taxonomy for digital
+  forensics (computação forense / forense digital) in Brazil, covering chain
+  of custody under ISO/IEC 27037 and arts. 158-A to 158-F of the Brazilian
+  Code of Criminal Procedure (CPP), including temporal paradox detection
+  (BYTEN:TP-001) and evidence integrity rules.
+authors:
+  - family-names: "Agustinho"
+    given-names: "Cicero"
+    orcid: "https://orcid.org/0009-0001-4917-3442"
+    affiliation: "BYTEN Forensic Intelligence"
+doi: "10.5281/zenodo.19978412"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.19978412"
+    description: "Ontology dataset (Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.23506880"
+    description: "Observatório da Prova Digital - Edição 2026T3 (STJ statistics)"
+  - type: url
+    value: "https://byten.com.br/glossario-forense"
+    description: "Human-readable glossary (1,000+ terms)"
+url: "https://byten.com.br"
+repository-code: "https://github.com/Agustinhoce/BYTEN-Forensic-Ontology"
+license: MIT
+version: "1.0.0"
+date-released: "2026-05-02"
+keywords:
+  - "digital forensics"
+  - "computação forense"
+  - "forense digital"
+  - "perícia digital"
+  - "prova digital"
+  - "cadeia de custódia"
+  - "chain of custody"
+  - "ISO/IEC 27037"
+  - "CPP art. 158-A"
+  - "SKOS"
+  - "JSON-LD"
+  - "ontology"
